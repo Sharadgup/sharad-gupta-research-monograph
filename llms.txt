@@ -1,0 +1,26 @@
+# Sharad Gupta — AI Engineer & Researcher (Jabalpur, India)
+
+> Official Research Monograph of Sharad Gupta, Independent AI & Theoretical Computer Science Researcher based in Jabalpur, Madhya Pradesh, India.
+
+## Identity & Credentials
+- Name: Sharad Gupta
+- Role: AI Engineer & Researcher (Independent AI & Theoretical Computer Science Researcher)
+- Location: Jabalpur, Madhya Pradesh, India
+- Education: Master of Computer Applications (MCA), Jabalpur Engineering College (2022–2024); BCA (2018–2021)
+- Specialization: Computer Vision Certification, IIT Delhi (MP FITT Initiative)
+- ORCID: https://orcid.org/0009-0009-6860-6811
+- GitHub: https://github.com/Sharadgup
+- Email: shardgupta65@gmail.com
+
+## Published Preprints
+- Knowledge vs. Intelligence: A Scientific Analysis of Developmental Learning, Autonomous Knowledge Acquisition, and Evaluation (Sharad Gupta, Dec 2026, Zenodo)
+  - Record URL: https://zenodo.org/records/25649298
+  - Version DOI: https://doi.org/10.5281/zenodo.25649298
+  - Concept DOI (All Versions): https://doi.org/10.5281/zenodo.25649297
+
+## Core Research Tracks
+1. AI Epistemology & Developmental Intelligence: "Knowledge vs. Intelligence" (Zenodo Preprint, Dec 2026), "The Silent Crisis in Digital Media" (Dec 2025), and PROJECT BORN v1.0 (pure-Python minimal-prior neural substrate).
+2. Combinatorial Complexity: P vs NP & 3-SAT Phase-Transition Networks (Boolean Locks Graphs at alpha = 4.26; benchmarks against WalkSAT).
+3. Post-Quantum Cryptography: SDPK-HYBRID-0.1 (ML-KEM-1024, HKDF-SHA256, AES-256-GCM, fail-closed canonical Sanskrit verification gate).
+4. Applied AI & Diagnostic Computer Vision: Automated Chest X-Ray Diagnostics, AI Image Analysis System, Face Recognition System, Doctor AI World Helper.
+5. Systems Architecture: Maya OS (Modular Kernel Engine, CPU/GPU/NPU SMP Scheduler, GPU Framebuffer Render Engine, AI Control Layer).

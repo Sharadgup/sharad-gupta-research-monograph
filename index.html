@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sharad Gupta — AI Engineer &amp; Researcher | Jabalpur, India</title>
-  <meta name="description" content="Sharad Gupta — AI Engineer &amp; Independent AI and Theoretical Computer Science Researcher based in Jabalpur, India. Research in developmental intelligence (VeriBORN v1.0), 3-SAT phase transitions, post-quantum cryptography (SDPK-HYBRID-0.1), diagnostic computer vision, and Maya OS." />
-  <meta name="keywords" content="Sharad Gupta, Sharad Gupta AI Engineer, Sharad Gupta AI Engineer Jabalpur, Sharad Gupta Researcher, Independent AI Researcher India, Theoretical Computer Science, VeriBORN v1.0, PROJECT BORN, SDPK-HYBRID-0.1, Maya OS, Jabalpur Engineering College, ORCID 0009-0009-6860-6811" />
+  <meta name="description" content="Sharad Gupta — AI Engineer &amp; Independent AI and Theoretical Computer Science Researcher based in Jabalpur, India. Research in continual online learning &amp; poisoning defense (VeriBORN v2.2 QSVR, VeriBORN v1.0), 3-SAT phase transitions, post-quantum cryptography (SDPK-HYBRID-0.1), diagnostic computer vision, and Maya OS." />
+  <meta name="keywords" content="Sharad Gupta, Sharad Gupta AI Engineer, Sharad Gupta AI Engineer Jabalpur, Sharad Gupta Researcher, Independent AI Researcher India, Theoretical Computer Science, VeriBORN v2.2, QSVR, Telling Drift from Poisoning, VeriBORN v1.0, PROJECT BORN, SDPK-HYBRID-0.1, Maya OS, Jabalpur Engineering College, ORCID 0009-0009-6860-6811" />
   <meta name="author" content="Sharad Gupta" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
@@ -39,7 +39,7 @@
         "@id": "#profilepage",
         "name": "Sharad Gupta — AI Engineer & Researcher | Jabalpur, India",
         "mainEntity": { "@id": "#sharad-gupta" },
-        "dateModified": "2026-12-25"
+        "dateModified": "2026-12-29"
       },
       {
         "@type": "Person",
@@ -47,7 +47,7 @@
         "name": "Sharad Gupta",
         "alternateName": ["Sharad Gupta AI Engineer", "Sharad Gupta Jabalpur", "Sharadgup"],
         "jobTitle": "AI Engineer & Researcher",
-        "description": "Independent AI and Theoretical Computer Science Researcher based in Jabalpur, Madhya Pradesh, India. Research covers developmental intelligence (VeriBORN v1.0), synthetic-data model collapse, 3-SAT phase-transition complexity, post-quantum hybrid cryptography (SDPK-HYBRID-0.1), diagnostic computer vision, and AI-native operating systems (Maya OS).",
+        "description": "Independent AI and Theoretical Computer Science Researcher based in Jabalpur, Madhya Pradesh, India. Research covers continual online learning and oracle-budgeted poisoning defense (VeriBORN v2.2 QSVR, VeriBORN v1.0), synthetic-data model collapse, 3-SAT phase-transition complexity, post-quantum hybrid cryptography (SDPK-HYBRID-0.1), diagnostic computer vision, and AI-native operating systems (Maya OS).",
         "email": "mailto:shardgupta65@gmail.com",
         "identifier": {
           "@type": "PropertyValue",
@@ -80,6 +80,7 @@
           "Artificial Intelligence Engineering",
           "Theoretical Computer Science",
           "Developmental AI and Minimal-Prior Learning",
+          "Online Continual Learning and Label-Poisoning Defense",
           "3-SAT Phase Transitions and Combinatorial Complexity",
           "Post-Quantum Cryptography (ML-KEM-1024)",
           "Diagnostic Computer Vision",
@@ -89,11 +90,33 @@
           "https://github.com/Sharadgup",
           "https://orcid.org/0009-0009-6860-6811",
           "https://in.linkedin.com/in/sharad-gupta-09b317201",
+          "https://doi.org/10.5281/zenodo.25738789",
+          "https://github.com/Sharadgup/veriborn-qsvr",
           "https://doi.org/10.5281/zenodo.25679403",
           "https://github.com/Sharadgup/veriborn-substrate",
           "https://zenodo.org/records/25649298",
           "https://shardgupta65.blogspot.com/2026/12/knowledge-vs-intelligence-scientific.html"
         ]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Telling Drift from Poisoning: Oracle-Budgeted Verified Rollback for Online Linear Streams",
+        "author": { "@id": "#sharad-gupta" },
+        "publisher": { "@type": "Organization", "name": "Zenodo" },
+        "datePublished": "2026-12-29",
+        "url": "https://doi.org/10.5281/zenodo.25738789",
+        "sameAs": "https://github.com/Sharadgup/veriborn-qsvr",
+        "identifier": "https://doi.org/10.5281/zenodo.25738789",
+        "abstract": "Introduces VeriBORN v2.2 (QSVR), a fixed-arena C++17 online linear learner (6.7-67.7 KB active SRAM, zero dynamic heap allocation) that separates genuine concept drift from adversarial label poisoning using a bounded trusted-oracle verification budget. Across 6,000,000 streaming events (50,000 steps x 30 held-out seeds x 4 scenarios), QSVR achieves 90.84%-97.02% during-attack accuracy using 0.05%-0.21% oracle queries, with a -0.54% clean-drift trade-off and explicit empirical confirmation of the zero-oracle (B=0) collapse boundary."
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "name": "VeriBORN v2.2 (QSVR) — C++17 Zero-Malloc Fixed-Arena Engine",
+        "author": { "@id": "#sharad-gupta" },
+        "codeRepository": "https://github.com/Sharadgup/veriborn-qsvr",
+        "programmingLanguage": ["C++17", "Python"],
+        "license": "https://opensource.org/licenses/MIT",
+        "version": "2.2"
       },
       {
         "@type": "ScholarlyArticle",
@@ -518,35 +541,45 @@
                 AI Epistemology, Data Integrity &amp; Developmental Intelligence
               </h3>
               <p class="text-sm text-[#c7c0b4] leading-relaxed">
-                Unifies three linked investigations: how synthetic AI content degrades the web's original data layer (<em class="text-[#eae2d3]">The Silent Crisis in Digital Media</em>, Dec 2025), why static pretraining differs from autonomous intelligence (<em class="text-[#eae2d3]">Knowledge vs. Intelligence</em>, Dec 2026), and an empirical minimal-prior testbed (<strong class="text-[#eae2d3] font-medium">VeriBORN v1.0</strong> — published Phase 2 Solutions Series #1).
+                Unifies a four-stage research arc: synthetic data degradation (<em class="text-[#eae2d3]">The Silent Crisis in Digital Media</em>, Dec 2025), foundational learning theory (<em class="text-[#eae2d3]">Knowledge vs. Intelligence</em>, Dec 2026), minimal-prior continual adaptation (<strong class="text-[#eae2d3] font-medium">VeriBORN v1.0</strong>), and oracle-budgeted drift-vs-poisoning rollback in online linear streams (<strong class="text-[#eae2d3] font-medium">VeriBORN v2.2 · QSVR</strong>, Dec 2026).
               </p>
 
-              <div class="space-y-3 pt-2 border-t border-[#c9b382]/15 text-xs sm:text-sm">
+              <div class="space-y-4 pt-2 border-t border-[#c9b382]/15 text-xs sm:text-sm">
                 <div>
-                  <span class="font-mono-tech text-[10px] uppercase tracking-widest text-[#c9b382] block">Published Phase 2 Solution · VeriBORN v1.0</span>
+                  <span class="font-mono-tech text-[10px] uppercase tracking-widest text-[#c9b382] block">Latest Published Preprint · VeriBORN v2.2 (QSVR)</span>
                   <p class="text-[#b8b1a5] mt-1">
-                    Built in 100% Pure Python Standard Library with zero pre-trained models or external ML APIs. Integrates F01–F06 deterministic clamped dynamics (<code class="font-mono-tech text-[#eae2d3]">[-W_lim, W_lim]</code>), need-gated SEER/LISTENER memory, positive-cycle anti-hallucination backtracking, label-free predictive coding, and RFC 5869 HKDF/HMAC vault sealing.
+                    <em class="text-[#eae2d3]">Telling Drift from Poisoning</em>: Zero-malloc C++17 fixed-arena online linear learner (<code class="font-mono-tech text-[#eae2d3]">6.7–67.7 KB</code> active SRAM, <code class="font-mono-tech text-[#eae2d3]">1.67–3.37M ev/s</code>) pairing pre-shift clean checkpointing with conjunction frozen-reserve stealth auditing. Verified across <strong class="text-[#eae2d3] font-medium">6,000,000 events</strong> (50K steps × 30 held-out seeds × 4 scenarios), with honest reporting of its <code class="font-mono-tech text-[#eae2d3]">-0.54%</code> clean-drift cost and <code class="font-mono-tech text-[#eae2d3]">B=0</code> zero-oracle collapse boundary.
                   </p>
                   <div class="flex flex-wrap gap-2.5 pt-2.5">
-                    <a href="https://doi.org/10.5281/zenodo.25679403" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded border border-[#c9b382]/40 bg-[#c9b382]/10 font-mono-tech text-[10px] uppercase tracking-wider text-[#c9b382] hover:bg-[#c9b382]/20 transition-colors">Zenodo Paper · DOI ↗</a>
-                    <a href="https://github.com/Sharadgup/veriborn-substrate" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded border border-[#c9b382]/25 bg-[#07080a]/70 font-mono-tech text-[10px] uppercase tracking-wider text-[#eae2d3] hover:border-[#c9b382]/60 transition-colors">GitHub Code (MIT) ↗</a>
+                    <a href="https://doi.org/10.5281/zenodo.25738789" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded border border-[#c9b382]/40 bg-[#c9b382]/10 font-mono-tech text-[10px] uppercase tracking-wider text-[#c9b382] hover:bg-[#c9b382]/20 transition-colors">Zenodo Paper · DOI ↗</a>
+                    <a href="https://github.com/Sharadgup/veriborn-qsvr" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1 rounded border border-[#c9b382]/25 bg-[#07080a]/70 font-mono-tech text-[10px] uppercase tracking-wider text-[#eae2d3] hover:border-[#c9b382]/60 transition-colors">C++17 / Python Code ↗</a>
                   </div>
                 </div>
-                <div class="grid grid-cols-3 gap-3 pt-2">
+                <div class="grid grid-cols-3 gap-3">
                   <div class="p-3 rounded bg-[#07080a]/70 border border-[#c9b382]/15">
-                    <div class="font-mono-tech text-[10px] text-[#98938a]">Suite H · Drift</div>
-                    <div class="font-mono-tech text-sm text-[#c9b382] mt-0.5">84.36%</div>
-                    <div class="text-[11px] text-[#98938a]">+29.1% vs static</div>
+                    <div class="font-mono-tech text-[10px] text-[#98938a]">Attack Acc (30s)</div>
+                    <div class="font-mono-tech text-sm text-[#c9b382] mt-0.5">90.8–97.0%</div>
+                    <div class="text-[11px] text-[#98938a]">6M stream events</div>
                   </div>
                   <div class="p-3 rounded bg-[#07080a]/70 border border-[#c9b382]/15">
-                    <div class="font-mono-tech text-[10px] text-[#98938a]">Suite F · OOD</div>
-                    <div class="font-mono-tech text-sm text-[#c9b382] mt-0.5">0.00%</div>
-                    <div class="text-[11px] text-[#98938a]">Hallucination rate</div>
+                    <div class="font-mono-tech text-[10px] text-[#98938a]">Oracle Budget</div>
+                    <div class="font-mono-tech text-sm text-[#c9b382] mt-0.5">0.05–0.21%</div>
+                    <div class="text-[11px] text-[#98938a]">Bounded audits</div>
                   </div>
                   <div class="p-3 rounded bg-[#07080a]/70 border border-[#c9b382]/15">
-                    <div class="font-mono-tech text-[10px] text-[#98938a]">Suites A–G</div>
-                    <div class="font-mono-tech text-sm text-[#c9b382] mt-0.5">PASS</div>
-                    <div class="text-[11px] text-[#98938a]">89.3% mem cut</div>
+                    <div class="font-mono-tech text-[10px] text-[#98938a]">Fixed Arena</div>
+                    <div class="font-mono-tech text-sm text-[#c9b382] mt-0.5">6.7–67.7 KB</div>
+                    <div class="text-[11px] text-[#98938a]">Zero-malloc C++17</div>
+                  </div>
+                </div>
+                <div class="pt-3 border-t border-[#c9b382]/10">
+                  <span class="font-mono-tech text-[10px] uppercase tracking-widest text-[#98938a] block">Prior Published Substrate · VeriBORN v1.0</span>
+                  <p class="text-[#b8b1a5] mt-1">
+                    100% Pure Python Standard Library minimal-prior substrate (<code class="font-mono-tech text-[#eae2d3]">84.36%</code> Rotating Hyperplane post-drift accuracy, <code class="font-mono-tech text-[#eae2d3]">0.00%</code> OOD hallucination, <code class="font-mono-tech text-[#eae2d3]">89.33%</code> working-set memory cut, RFC 5869 HKDF/HMAC vault sealing).
+                  </p>
+                  <div class="flex flex-wrap gap-2.5 pt-2">
+                    <a href="https://doi.org/10.5281/zenodo.25679403" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded border border-[#c9b382]/30 bg-[#c9b382]/5 font-mono-tech text-[10px] uppercase tracking-wider text-[#c9b382] hover:bg-[#c9b382]/15 transition-colors">v1.0 DOI ↗</a>
+                    <a href="https://github.com/Sharadgup/veriborn-substrate" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded border border-[#c9b382]/20 bg-[#07080a]/70 font-mono-tech text-[10px] uppercase tracking-wider text-[#eae2d3] hover:border-[#c9b382]/50 transition-colors">v1.0 GitHub (MIT) ↗</a>
                   </div>
                 </div>
               </div>
@@ -863,6 +896,10 @@
 
         <div id="pub-list" class="space-y-4">
           <article class="monograph-card rounded-lg p-5 sm:p-6 space-y-2">
+            <h3 class="font-serif-editorial text-2xl text-[#eae2d3]">Telling Drift from Poisoning: Oracle-Budgeted Verified Rollback for Online Linear Streams (Dec 2026)</h3>
+            <p class="text-sm text-[#b8b1a5]">VeriBORN v2.2 (QSVR) by Sharad Gupta (Zenodo Concept DOI: 10.5281/zenodo.25738789; v1.0 DOI: 10.5281/zenodo.25738790). Zero-malloc C++17 fixed-arena online linear learner (6.7–67.7 KB SRAM) achieving 90.84%–97.02% during-attack accuracy across 6,000,000 streaming events using 0.05%–0.21% trusted-oracle queries, with a -0.54% clean-drift trade-off and explicit B=0 collapse boundary.</p>
+          </article>
+          <article class="monograph-card rounded-lg p-5 sm:p-6 space-y-2">
             <h3 class="font-serif-editorial text-2xl text-[#eae2d3]">VeriBORN v1.0: A Verified, Bounded Online Resolutive Neural Substrate for Zero-Pretraining Continual Adaptation (Dec 2026)</h3>
             <p class="text-sm text-[#b8b1a5]">Phase 2 Solutions Series #1 by Sharad Gupta (Zenodo DOI: 10.5281/zenodo.25679403). 100% Pure Python Standard Library substrate achieving 84.36% post-drift accuracy on Rotating Hyperplane, 0.00% OOD hallucination, 89.33% memory reduction, and 9.8x less forgetting.</p>
           </article>
@@ -975,15 +1012,15 @@
             <div id="topo-detail" class="space-y-4">
               <h3 class="font-serif-editorial text-3xl text-[#eae2d3]">AI Epistemology &amp; Minimal-Prior Learning</h3>
               <p class="text-sm text-[#c7c0b4] leading-relaxed">
-                Separating statistical recall from continual, experience-grounded adaptation. Includes empirical analysis of synthetic-data model collapse and the Pure Python VeriBORN v1.0 substrate (Zenodo DOI: 10.5281/zenodo.25679403).
+                Separating statistical recall from continual, experience-grounded adaptation. Spans synthetic-data model collapse, Pure Python VeriBORN v1.0 (DOI: 10.5281/zenodo.25679403), and C++17 Fixed-Arena VeriBORN v2.2 QSVR for drift-vs-poisoning rollback (DOI: 10.5281/zenodo.25738789).
               </p>
               <div>
                 <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[#c9b382] mb-2">Methods &amp; Technical Stack</div>
                 <div class="flex flex-wrap gap-2 font-mono-tech text-[11px] text-[#eae2d3]">
+                  <span class="px-2.5 py-1 rounded bg-[#07080a] border border-[#c9b382]/20">C++17 Fixed-Arena</span>
                   <span class="px-2.5 py-1 rounded bg-[#07080a] border border-[#c9b382]/20">Pure Python Stdlib</span>
-                  <span class="px-2.5 py-1 rounded bg-[#07080a] border border-[#c9b382]/20">Developmental AI</span>
                   <span class="px-2.5 py-1 rounded bg-[#07080a] border border-[#c9b382]/20">Continual Learning</span>
-                  <span class="px-2.5 py-1 rounded bg-[#07080a] border border-[#c9b382]/20">Deterministic Graphs</span>
+                  <span class="px-2.5 py-1 rounded bg-[#07080a] border border-[#c9b382]/20">Oracle-Budgeted Rollback</span>
                 </div>
               </div>
             </div>
@@ -1023,9 +1060,9 @@
             <div class="relative">
               <span class="absolute -left-[31px] sm:-left-[39px] top-1.5 w-3 h-3 rounded-full bg-[#c9b382] ring-4 ring-[#07080a]"></span>
               <div class="font-mono-tech text-xs text-[#c9b382] uppercase tracking-widest">Dec 2026</div>
-              <h3 class="font-serif-editorial text-2xl text-[#eae2d3] mt-1">Knowledge vs. Intelligence · VeriBORN v1.0 · SDPK-HYBRID-0.1</h3>
+              <h3 class="font-serif-editorial text-2xl text-[#eae2d3] mt-1">VeriBORN v2.2 (QSVR) · VeriBORN v1.0 · Knowledge vs. Intelligence</h3>
               <p class="text-sm text-[#b8b1a5] mt-1.5 leading-relaxed">
-                Published the scientific research report contrasting memorized knowledge against minimal-prior learning; published VeriBORN v1.0 (Zenodo DOI: 10.5281/zenodo.25679403 & MIT GitHub repo) passing Phases A–D and Suites E–H international benchmarks; authored the 6-layer post-quantum SDPK-HYBRID-0.1 specification; benchmarked 3-SAT solvers against WalkSAT at N=80.
+                Published <em class="text-[#eae2d3]">Telling Drift from Poisoning</em> / VeriBORN v2.2 QSVR (Zenodo DOI: 10.5281/zenodo.25738789 &amp; C++17 GitHub repo), verified across 6,000,000 streaming events; published VeriBORN v1.0 (DOI: 10.5281/zenodo.25679403) and <em class="text-[#eae2d3]">Knowledge vs. Intelligence</em> (DOI: 10.5281/zenodo.25649297); authored SDPK-HYBRID-0.1 and benchmarked 3-SAT solvers against WalkSAT at N=80.
               </p>
             </div>
 
@@ -1141,7 +1178,7 @@
         <div>
           <label for="inq-topic" class="block font-mono-tech text-[10px] uppercase tracking-widest text-[#98938a] mb-1">Research Track</label>
           <select id="inq-topic" name="research_track" class="w-full px-3 py-2 rounded bg-[#07080a] border border-[#c9b382]/25 text-sm text-[#eae2d3] focus:outline-none focus:border-[#c9b382]">
-            <option value="AI Epistemology / VeriBORN v1.0">AI Epistemology &amp; VeriBORN v1.0</option>
+            <option value="AI Epistemology / VeriBORN v1.0 &amp; v2.2 QSVR">AI Epistemology &amp; VeriBORN (v1.0 / v2.2 QSVR)</option>
             <option value="P vs NP / 3-SAT">P vs NP &amp; 3-SAT Phase Transitions</option>
             <option value="SDPK-HYBRID-0.1 Cryptography">SDPK-HYBRID-0.1 Post-Quantum Crypto</option>
             <option value="Maya OS / AI Engineering Role">Maya OS / AI Engineering Collaboration</option>
@@ -1757,6 +1794,16 @@
        * ------------------------------------------------------------------- */
       const publications = [
         {
+          id: 'pub-qsvr',
+          year: 'Dec 2026',
+          category: 'ai',
+          badge: 'Zenodo Preprint · DOI 10.5281/zenodo.25738789',
+          title: 'Telling Drift from Poisoning: Oracle-Budgeted Verified Rollback for Online Linear Streams',
+          url: 'https://doi.org/10.5281/zenodo.25738789',
+          abstract: 'Introduces VeriBORN v2.2 (QSVR), a zero-malloc C++17 fixed-arena online linear learner (6.7–67.7 KB active SRAM, 1.67–3.37M events/s) separating genuine concept drift from adversarial label poisoning via pre-shift clean checkpointing and conjunction frozen-reserve stealth auditing. Across 6,000,000 streaming events (50,000 steps x 30 held-out seeds x 4 scenarios), QSVR achieves 90.84%–97.02% during-attack accuracy using 0.05%–0.21% oracle queries, with a -0.54% clean-drift trade-off (0.03 mean false rollbacks), DualMahalanobisOOD AUROC 0.967–1.000, and empirical verification of the B=0 zero-oracle collapse boundary (19.99%–30.65%). Open-source MIT code: https://github.com/Sharadgup/veriborn-qsvr',
+          bibtex: '@misc{gupta2026telling_drift_poisoning,\n  author = {Sharad Gupta},\n  title = {Telling Drift from Poisoning: Oracle-Budgeted Verified Rollback for Online Linear Streams},\n  year = {2026},\n  month = {December},\n  publisher = {Zenodo},\n  version = {1.0},\n  doi = {10.5281/zenodo.25738789},\n  url = {https://doi.org/10.5281/zenodo.25738789}\n}'
+        },
+        {
           id: 'pub-0',
           year: 'Dec 2026',
           category: 'ai',
@@ -1884,8 +1931,8 @@
       const topoData = {
         epist: {
           title: 'AI Epistemology & Minimal-Prior Learning',
-          desc: 'Separating statistical recall from continual, experience-grounded adaptation. Encompasses analysis of synthetic-data model collapse and the Pure Python VeriBORN v1.0 substrate (Zenodo DOI: 10.5281/zenodo.25679403).',
-          tags: ['Pure Python Stdlib', 'Developmental AI', 'Continual Learning', 'Deterministic Graphs']
+          desc: 'Separating statistical recall from continual, experience-grounded adaptation. Spans synthetic-data model collapse, Pure Python VeriBORN v1.0 (DOI: 10.5281/zenodo.25679403), and C++17 Fixed-Arena VeriBORN v2.2 QSVR for drift-vs-poisoning rollback (DOI: 10.5281/zenodo.25738789).',
+          tags: ['C++17 Fixed-Arena', 'Pure Python Stdlib', 'Continual Learning', 'Oracle-Budgeted Rollback']
         },
         complexity: {
           title: 'Combinatorial Complexity & 3-SAT',
